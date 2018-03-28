@@ -1,0 +1,15 @@
+Currently implemented functions:
+GPIO.setmode
+GPIO.setwarnings
+GPIO.setup
+GPIO.output
+GPIO.input
+GPIO.cleanup
+
+Functions still in development:
+GPIO.PWM
+GPIO.wait_for_edge
+GPIO.event_detected
+GPIO.add_event_detect
+GPIO.add_event_callback
+GPIO.remove_event_detect
