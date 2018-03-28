@@ -1,6 +1,7 @@
 ### Implemented
 Currently implemented functions:<br>
 * GPIO.setmode()
+* GPIO.getmode()
 * GPIO.setwarnings()
 * GPIO.setup()
 * GPIO.output()
