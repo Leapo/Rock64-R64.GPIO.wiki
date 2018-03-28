@@ -43,5 +43,5 @@ Pi P5+: 11      | 51           | 85           |             | YES
 Pi P5+: 12      | 52           | 84           |             | YES
 Pi P5+: 13      | 53           | 27           |             |  
 Pi P5+: 14      | 54           | 86           |             | YES
-Pi P5+: 21      | 61           | 89           | 2           | YES (Duplicate of Pi-2: 3)
-Pi P5+: 22      | 62           | 88           | 3           | YES (Duplicate of Pi-2: 5)
+Pi P5+: 21      | 61           | 89           | 2           | YES (Duplicate, Pi-2: 3)
+Pi P5+: 22      | 62           | 88           | 3           | YES (Duplicate, Pi-2: 5)
