@@ -4,6 +4,7 @@ R64.GPIO supports three GPIO modes: **ROCK**, **BOARD**, and **BCM**.
 * **BCM** attempts to emulate the layout of the Raspberry Pi's 40-pin header.<br>
   * BCM 4, 5, 6, 17, and 27 are mapped to the Pi P5+ header due to compatibility issues.
   * BCM 12, 13, 16, 19, 20, 21, and 26 are not usable if a MicroSD card is inserted.
+  * BCM is only able to access 28 (out of 33 total) GPIO pins.
 
 The following table compares all available layouts against the physical pin-outs of the Pi-2 and Pi P5+ buses.
 
