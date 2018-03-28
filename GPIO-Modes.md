@@ -1,4 +1,4 @@
-R64.GPIO supports three GPIO modes: ROCK, BOARD, and BCM.
+R64.GPIO supports three GPIO modes: **ROCK**, **BOARD**, and **BCM**.
 
 **ROCK** is the default mode, which uses standard Rock64 GPIO numbers.<br>
 **BOARD** allows you to use pin numbers when working with GPIOs instead of GPIO numbers.<br>
@@ -28,4 +28,16 @@ Pi-2: 35        | 35           | 33           |
 Pi-2: 36        | 36           | 37           |  
 Pi-2: 37        | 37           | 34           |  
 Pi-2: 38        | 38           | 36           |  
-Pi-2: 40        | 40           | 35           | 
+Pi-2: 40        | 40           | 35           |  
+Pi P5+: 3       | 43           | 81           |  
+Pi P5+: 4       | 44           | 82           |  
+Pi P5+: 5       | 45           | 87           |  
+Pi P5+: 6       | 46           | 83           |  
+Pi P5+: 9       | 49           | 80           |  
+Pi P5+: 10      | 50           | 79           |  
+Pi P5+: 11      | 51           | 85           |  
+Pi P5+: 12      | 52           | 84           |  
+Pi P5+: 13      | 53           | 27           |  
+Pi P5+: 14      | 54           | 86           |  
+Pi P5+: 21      | 61           | 89           |  
+Pi P5+: 22      | 62           | 88           |  
