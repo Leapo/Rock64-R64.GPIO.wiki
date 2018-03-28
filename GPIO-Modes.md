@@ -4,7 +4,7 @@ R64.GPIO supports three GPIO modes: **ROCK**, **BOARD**, and **BCM**.
 **BOARD** allows you to use pin numbers when working with GPIOs instead of GPIO numbers.<br>
 **BCM** attempts to emulate the layout of the Raspberry Pi's 40-pin header.<br>
 
-Pin (Physical)# | Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM)
+Pin# (Physical) | Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM)
 :-------------: | :----------: | :----------: | :---------:
 Pi-2: 3         | 3            | 89           |  
 Pi-2: 5         | 5            | 88           |  
