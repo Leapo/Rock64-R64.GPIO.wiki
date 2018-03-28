@@ -5,6 +5,7 @@ R64.GPIO supports three GPIO modes: ROCK, BOARD, and BCM.
 **BCM** attempts to emulate the layout of the Raspberry Pi's 40-pin header.<br>
 
 Pi-2 Bus
+
 Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM)
 ------------ | ------------ | -----------
 3            | 89           |  
@@ -32,6 +33,7 @@ Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM)
 40           | 35           | 
 
 Pi P5+ Bus
+
 Pin# | Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM)
 ---- | ------------ | ------------ | -----------
 1    | 43           |              | 
