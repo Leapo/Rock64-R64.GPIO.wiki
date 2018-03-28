@@ -1,4 +1,7 @@
 ### Implemented
+
+***
+
 Currently implemented functions:<br>
 * GPIO.setmode
 * GPIO.setwarnings
@@ -8,6 +11,9 @@ Currently implemented functions:<br>
 * GPIO.cleanup
 
 ### Planned
+
+***
+
 Functions still in development:<br>
 * GPIO.PWM
 * GPIO.wait_for_edge
