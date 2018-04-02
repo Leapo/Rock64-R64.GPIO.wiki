@@ -6,15 +6,15 @@ Currently implemented functions:<br>
 * GPIO.setup()
 * GPIO.output()
 * GPIO.input()
-* GPIO.cleanup()
-
-### Planned
-Functions still in development:<br>
 * GPIO.PWM()
   * start()
   * stop()
   * ChangeFrequency()
   * ChangeDutyCycle()
+* GPIO.cleanup()
+
+### Planned
+Functions still in development:<br>
 * GPIO.wait_for_edge()
 * GPIO.event_detected()
 * GPIO.add_event_detect()
