@@ -11,6 +11,10 @@ Currently implemented functions:<br>
 ### Planned
 Functions still in development:<br>
 * GPIO.PWM()
+  * start()
+  * stop()
+  * ChangeFrequency()
+  * ChangeDutyCycle()
 * GPIO.wait_for_edge()
 * GPIO.event_detected()
 * GPIO.add_event_detect()
