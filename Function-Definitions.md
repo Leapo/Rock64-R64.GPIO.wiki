@@ -58,7 +58,7 @@ Argument     | Options
 :----------: | :---
 channel      | ROCK, BOARD, or BCM number.
 
-**p.start(dutycycle, pwm_precision)**<br>
+<br>**p.start(dutycycle, pwm_precision)**<br>
 Starts the background process "p", with desired duty cycle and precision
 
 Argument      | Options
@@ -66,17 +66,17 @@ Argument      | Options
 dutycycle     | Number between 1 and 100 (%)
 pwm_precision | GPIO.HIGH (default), GPIO.LOW
 
-**p.stop()**<br>
+<br>**p.stop()**<br>
 Stops the background process "p"
 
-**p.ChangeFrequency(frequency)**<br>
+<br>**p.ChangeFrequency(frequency)**<br>
 Change the frequency of "p"
 
 Argument      | Options
 :-----------: | :---
 frequency     | Number (Hz)
 
-**p.ChangeDutyCycle(dutycycle)**<br>
+<br>**p.ChangeDutyCycle(dutycycle)**<br>
 Change the duty cycle of "p"
 
 Argument      | Options
