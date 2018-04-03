@@ -63,8 +63,8 @@ Starts the background process "p", with desired duty cycle and precision
 
 Argument      | Options
 :-----------: | :---
-dutycycle     | Number between 1 and 100
-pwm_precision | 
+dutycycle     | Number between 1 and 100 (%)
+pwm_precision | GPIO.HIGH (default), GPIO.LOW
 
 **p.stop()**<br>
 Stops the background process "p"
@@ -72,8 +72,16 @@ Stops the background process "p"
 **p.ChangeFrequency(frequency)**<br>
 Change the frequency of "p"
 
+Argument      | Options
+:-----------: | :---
+frequency     | Number (Hz)
+
 **p.ChangeDutyCycle(dutycycle)**<br>
 Change the duty cycle of "p"
+
+Argument      | Options
+:-----------: | :---
+dutycycle     | Number between 1 and 100 (%)
 
 <br>
 
