@@ -33,14 +33,19 @@ Cleans up the specified GPIO export. If no channel is specified, cleans up all G
 
 ### PWM Outputs
 **p=GPIO.PWM(channel, frequency)**<br>
+Creates a new PWM object "p"
 
 **p.start(dutycycle, pwm_precision)**<br>
+Starts the background process "p", with desired duty cycle and precision
 
 **p.stop()**<br>
+Stops the background process "p"
 
 **p.ChangeFrequency(frequency)**<br>
+Change the frequency of "p"
 
 **p.ChangeDutyCycle(dutycycle)**<br>
+Change the duty cycle of "p"
 
 ### Interrupts
 Work in progress...
