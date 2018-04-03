@@ -12,7 +12,7 @@
     * `stop()`
     * `ChangeFrequency()`
     * `ChangeDutyCycle()`
-* [Interrupts](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#interrupts) (Not yet implemented):
+* [Interrupts](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#interrupts):
   * `GPIO.wait_for_edge()`
   * `GPIO.event_detected()`
   * `GPIO.add_event_detect()`
