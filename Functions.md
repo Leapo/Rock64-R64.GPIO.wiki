@@ -1,17 +1,21 @@
 ### Implemented
 Currently implemented functions:<br>
-* `GPIO.setmode()`
-* `GPIO.getmode()`
-* `GPIO.setwarnings()`
-* `GPIO.setup()`
-* `GPIO.output()`
-* `GPIO.input()`
-* `GPIO.PWM()`
-  * `start()`
-  * `stop()`
-  * `ChangeFrequency()`
-  * `ChangeDutyCycle()`
-* `GPIO.cleanup()`
+* Basic GPIO:
+  * `GPIO.setmode()`
+  * `GPIO.getmode()`
+  * `GPIO.setwarnings()`
+  * `GPIO.setup()`
+  * `GPIO.output()`
+  * `GPIO.input()`
+  * `GPIO.cleanup()`
+* PWM Output:
+  * `GPIO.PWM()`
+    * `start()`
+    * `stop()`
+    * `ChangeFrequency()`
+    * `ChangeDutyCycle()`
+* Interrupts:
+  * Not yet implemented
 
 ### Planned
 Functions still in development:<br>
