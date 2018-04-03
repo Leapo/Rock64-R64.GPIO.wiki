@@ -1,6 +1,6 @@
 ### Implemented
 Currently implemented functions:<br>
-* Basic GPIO:
+* [Basic GPIO](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#basic-gpio):
   * `GPIO.setmode()`
   * `GPIO.getmode()`
   * `GPIO.setwarnings()`
@@ -8,13 +8,13 @@ Currently implemented functions:<br>
   * `GPIO.output()`
   * `GPIO.input()`
   * `GPIO.cleanup()`
-* PWM Output:
+* [PWM Output](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#basic-gpio):
   * `GPIO.PWM()`
     * `start()`
     * `stop()`
     * `ChangeFrequency()`
     * `ChangeDutyCycle()`
-* Interrupts:
+* [Interrupts](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#basic-gpio):
   * Not yet implemented
 
 ### Planned
