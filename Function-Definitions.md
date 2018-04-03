@@ -24,7 +24,7 @@ Argument     | Options
 channel      | ROCK, BOARD, or BCM number<br>Note: Set setup multiple channels, send multiple values, e.g. [14, 15]
 direction    | GPIO.IN, GPIO.OUT
 pull_up_down | GPIO.PUD_DOWN (default), GPIO.PUD_UP
-initial      | GPIO.LOW (default), GPIO.HIGH<br>Note: If multiple channels, can be multiple values, e.g. [GPIO.LOW, GPIO.HIGH]
+initial      | GPIO.LOW (default), GPIO.HIGH<br>Note: If multiple channels, accepts multiple values, e.g. [GPIO.LOW, GPIO.HIGH]
 
 **GPIO.output(channel, var_state)**<br>
 Sets the output state of a GPIO export.
@@ -32,7 +32,7 @@ Sets the output state of a GPIO export.
 Argument     | Options
 :----------: | :---
 channel      | ROCK, BOARD, or BCM number<br>Note: To output to multiple channels, send multiple values, e.g. [14, 15]
-var_state    | GPIO.LOW, GPIO.HIGH<br>Note: If multiple channels, can be multiple values, e.g. [GPIO.LOW, GPIO.HIGH]
+var_state    | GPIO.LOW, GPIO.HIGH<br>Note: If multiple channels, accepts multiple values, e.g. [GPIO.LOW, GPIO.HIGH]
 
 **GPIO.input(channel)**<br>
 Returns the current state of a GPIO export.
