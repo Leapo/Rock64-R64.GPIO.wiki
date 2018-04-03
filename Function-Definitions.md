@@ -82,4 +82,17 @@ Argument        | Options
 `dutycycle`     | Number between `1` and `100` (%)
 
 ### Interrupts
+**`GPIO.wait_for_edge()`**<br>
+Not yet implemented.
+
+**`GPIO.event_detected()`**<br>
+Not yet implemented.
+
+**`GPIO.add_event_detect()`**<br>
+Not yet implemented.
+
+**`GPIO.add_event_callback()`**<br>
+Not yet implemented.
+
+**`GPIO.remove_event_detect()`**<br>
 Not yet implemented.
