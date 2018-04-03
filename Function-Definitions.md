@@ -54,8 +54,17 @@ channel      | ROCK, BOARD, or BCM number.
 **p=GPIO.PWM(channel, frequency)**<br>
 Creates a new PWM object "p"
 
+Argument     | Options
+:----------: | :---
+channel      | ROCK, BOARD, or BCM number.
+
 **p.start(dutycycle, pwm_precision)**<br>
 Starts the background process "p", with desired duty cycle and precision
+
+Argument      | Options
+:-----------: | :---
+dutycycle     | Number between 1 and 100
+pwm_precision | 
 
 **p.stop()**<br>
 Stops the background process "p"
