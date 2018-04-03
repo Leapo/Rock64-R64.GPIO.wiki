@@ -48,8 +48,6 @@ Argument     | Options
 :----------: | :---
 channel      | ROCK, BOARD, or BCM number.
 
-<br>
-
 ### PWM Outputs
 **p=GPIO.PWM(channel, frequency)**<br>
 Creates a new PWM object "p"
@@ -82,8 +80,6 @@ Change the duty cycle of "p"
 Argument      | Options
 :-----------: | :---
 dutycycle     | Number between 1 and 100 (%)
-
-<br>
 
 ### Interrupts
 Work in progress...
