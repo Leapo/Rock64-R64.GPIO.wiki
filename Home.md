@@ -1,1 +1,1 @@
-**R64.GPIO** is a Python module for the Rock64 single-board computer, which aims to be a code-compatible re-implementation of RPi.GPIO.
+**R64.GPIO** is a Python module for the Rock64 single-board computer, which aims to be a code-compatible re-implementation of [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/BasicUsage/).
