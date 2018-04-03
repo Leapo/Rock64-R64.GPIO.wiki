@@ -21,7 +21,7 @@ Configures a new GPIO export.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCK, BOARD, or BCM number<br>Note: Can be multiple numbers, e.g. [14, 15]
+channel      | ROCK, BOARD, or BCM number<br>Note: Can be multiple values, e.g. [14, 15]
 direction    | GPIO.IN, GPIO.OUT
 pull_up_down | GPIO.PUD_DOWN (default), GPIO.PUD_UP
 initial      | GPIO.LOW (default), GPIO.HIGH
@@ -31,8 +31,8 @@ Sets the output state of a GPIO export.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCK, BOARD, or BCM number<br>Note: Can be multiple numbers, e.g. [14, 15]
-var_state    | GPIO.LOW, GPIO.HIGH
+channel      | ROCK, BOARD, or BCM number<br>Note: Can be multiple values, e.g. [14, 15]
+var_state    | GPIO.LOW, GPIO.HIGH<br>Note: If multiple channels, can be multiple values, e.g. [GPIO.LOW, GPIO.HIGH]
 
 **GPIO.input(channel)**<br>
 Returns the current state of a GPIO export.
