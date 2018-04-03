@@ -82,4 +82,4 @@ Argument      | Options
 dutycycle     | Number between 1 and 100 (%)
 
 ### Interrupts
-Work in progress...
+Not yet implemented.
