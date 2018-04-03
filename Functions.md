@@ -1,3 +1,4 @@
+For detailed information about each function, see the [Function Definitions](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions) page.
 * [Basic GPIO](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#basic-gpio):
   * `GPIO.setmode()`
   * `GPIO.getmode()`
