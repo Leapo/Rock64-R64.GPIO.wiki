@@ -21,7 +21,7 @@ Configures a new GPIO export.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCk, BOARD, or BCM number.
+channel      | ROCK, BOARD, or BCM number (Can be multiple numbers, e.g. [14, 15])
 direction    | GPIO.IN, GPIO.OUT
 pull_up_down | GPIO.PUD_DOWN (default), GPIO.PUD_UP
 initial      | GPIO.LOW (default), GPIO.HIGH
@@ -31,7 +31,7 @@ Sets the output state of a GPIO export.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCk, BOARD, or BCM number.
+channel      | ROCK, BOARD, or BCM number (Can be multiple numbers, e.g. [14, 15])
 var_state    | GPIO.LOW, GPIO.HIGH
 
 **GPIO.input(channel)**<br>
@@ -39,14 +39,14 @@ Returns the current state of a GPIO export.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCK, BOARD, or BCM number.
+channel      | ROCK, BOARD, or BCM number
 
 **GPIO.cleanup(channel)**<br>
 Cleans up the specified GPIO export. If no channel is specified, cleans up all GPIO exports.
 
 Argument     | Options
 :----------: | :---
-channel      | ROCK, BOARD, or BCM number.
+channel      | ROCK, BOARD, or BCM number
 
 ### PWM Outputs
 **p=GPIO.PWM(channel, frequency)**<br>
@@ -54,7 +54,7 @@ Creates a new PWM object "p"
 
 Argument     | Options
 :----------: | :---
-channel      | ROCK, BOARD, or BCM number.
+channel      | ROCK, BOARD, or BCM number
 
 **p.start(dutycycle, pwm_precision)**<br>
 Starts the background process "p", with desired duty cycle and precision
