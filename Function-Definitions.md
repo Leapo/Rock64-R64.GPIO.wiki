@@ -46,7 +46,7 @@ Cleans up the specified GPIO export. If no channel is specified, cleans up all G
 
 Argument       | Options
 :------------: | :---
-`channel`      | `ROCK`, `BOARD`, or `BCM` number
+`channel`      | `ROCK`, `BOARD`, or `BCM` number<br>Note: To cleanup multiple channels, send multiple values, e.g. `[14, 15]`
 
 ### PWM Outputs
 **`p=GPIO.PWM(channel, frequency)`**<br>
