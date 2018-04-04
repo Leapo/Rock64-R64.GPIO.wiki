@@ -21,7 +21,7 @@ Configures a new GPIO export.
 
 Argument       | Options
 :------------: | :---
-`channel`      | `ROCK`, `BOARD`, or `BCM` number<br>Note: Set setup multiple channels, send multiple values, e.g. `[14, 15]`
+`channel`      | `ROCK`, `BOARD`, or `BCM` number<br>Note: To setup multiple channels, send multiple values, e.g. `[14, 15]`
 `direction`    | `GPIO.IN`, `GPIO.OUT`
 `pull_up_down` | `GPIO.PUD_DOWN` (default), `GPIO.PUD_UP`
 `initial`      | `GPIO.LOW` (default), `GPIO.HIGH`<br>Note: If multiple channels, accepts multiple values, e.g. `[GPIO.LOW, GPIO.HIGH]`
