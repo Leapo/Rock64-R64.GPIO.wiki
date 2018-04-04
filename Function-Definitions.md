@@ -32,7 +32,7 @@ Sets the output state of a GPIO export.
 Argument       | Options
 :------------: | :---
 `channel`      | `ROCK`, `BOARD`, or `BCM` number<br>Note: To output to multiple channels, send multiple values, e.g. `[14, 15]`
-`var_state`    | `GPIO.LOW`, `GPIO.HIGH`<br>Note: If multiple channels, accepts multiple values, e.g. `[GPIO.LOW, GPIO.HIGH]`
+`value`    | `GPIO.LOW`, `GPIO.HIGH`<br>Note: If multiple channels, accepts multiple values, e.g. `[GPIO.LOW, GPIO.HIGH]`
 
 **`GPIO.input(channel)`**<br>
 Returns the current state of a GPIO export.
