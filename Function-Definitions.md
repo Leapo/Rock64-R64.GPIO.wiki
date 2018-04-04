@@ -26,7 +26,7 @@ Argument       | Options
 `pull_up_down` | `GPIO.PUD_DOWN` (default), `GPIO.PUD_UP`
 `initial`      | `GPIO.LOW` (default), `GPIO.HIGH`<br>Note: If multiple channels, accepts multiple values, e.g. `[GPIO.LOW, GPIO.HIGH]`
 
-**`GPIO.output(channel, var_state)`**<br>
+**`GPIO.output(channel, value)`**<br>
 Sets the output state of a GPIO export.
 
 Argument       | Options
