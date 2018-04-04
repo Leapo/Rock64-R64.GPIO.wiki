@@ -82,8 +82,15 @@ Argument        | Options
 `dutycycle`     | Number between `1` and `100` (%)
 
 ### Interrupts
-**`GPIO.wait_for_edge()`**<br>
-Not yet implemented.
+**`GPIO.wait_for_edge(channel, edge, bouncetime, timeout)`**<br>
+Pause execution until the desired interrupt is triggered.
+
+Argument        | Options
+:-------------: | :---
+`channel`       | `ROCK`, `BOARD`, or `BCM` number
+`edge`          | `GPIO.RISING`, `GPIO.FALLING`, `GPIO.BOTH`
+`bouncetime`    | debounce time in ms
+`timeout`       | timeout in ms
 
 **`GPIO.event_detected()`**<br>
 Not yet implemented.
