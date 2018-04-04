@@ -89,8 +89,8 @@ Argument        | Options
 :-------------: | :---
 `channel`       | `ROCK`, `BOARD`, or `BCM` number
 `edge`          | `GPIO.RISING`, `GPIO.FALLING`, `GPIO.BOTH`
-`bouncetime`    | debounce time in ms
-`timeout`       | timeout in ms
+`bouncetime`    | Debounce time in milliseconds (optional)
+`timeout`       | Timeout in milliseconds (optional)
 
 **`GPIO.event_detected()`**<br>
 Not yet implemented.
