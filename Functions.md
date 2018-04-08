@@ -2,6 +2,7 @@ For detailed information about each function, see the [Function Definitions](htt
 * [Basic GPIO](https://github.com/Leapo/Rock64-R64.GPIO/wiki/Function-Definitions#basic-gpio):
   * `GPIO.setmode()`
   * `GPIO.getmode()`
+  * `GPIO.gpio_function()`
   * `GPIO.setwarnings()`
   * `GPIO.setup()`
   * `GPIO.output()`
