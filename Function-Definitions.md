@@ -11,6 +11,7 @@ Returns the current GPIO mode in the form of `ROCK`, `BOARD`, or `BCM`
 
 **`GPIO.gpio_function(channel)`**<br>
 Returns the current function of a GPIo export in the form of "GPIO.INPUT", "GPIO.OUTPUT", or "GPIO.UNKNOWN".
+
 Argument       | Options
 :------------: | :---
 `channel`      | `ROCK`, `BOARD`, or `BCM` number
