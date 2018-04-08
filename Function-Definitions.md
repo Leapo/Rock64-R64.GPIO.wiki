@@ -9,6 +9,9 @@ Argument       | Options
 **`GPIO.getmode()`**<br>
 Returns the current GPIO mode in the form of `ROCK`, `BOARD`, or `BCM`
 
+**`GPIO.gpio_function()`**
+Not yet implemented.
+
 **`GPIO.setwarnings(state)`**<br>
 Sets the desired warning mode.
 
