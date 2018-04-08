@@ -4,7 +4,7 @@ Sets the desired GPIO mode.
 
 Argument       | Options
 :------------: | :---
-`mode`         | `ROCK` (default), `BOARD`, `BCM`
+`mode`         | `ROCK`, `BOARD`, `BCM`
 
 **`GPIO.getmode()`**<br>
 Returns the current GPIO mode in the form of `ROCK`, `BOARD`, or `BCM`
