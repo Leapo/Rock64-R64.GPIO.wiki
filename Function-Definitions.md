@@ -9,8 +9,11 @@ Argument       | Options
 **`GPIO.getmode()`**<br>
 Returns the current GPIO mode in the form of `ROCK`, `BOARD`, or `BCM`
 
-**`GPIO.gpio_function()`**<br>
-Not yet implemented.
+**`GPIO.gpio_function(channel)`**<br>
+Returns the current function of a GPIo export in the form of "GPIO.INPUT", "GPIO.OUTPUT", or "GPIO.UNKNOWN".
+Argument       | Options
+:------------: | :---
+`channel`      | `ROCK`, `BOARD`, or `BCM` number
 
 **`GPIO.setwarnings(state)`**<br>
 Sets the desired warning mode.
