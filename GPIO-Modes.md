@@ -12,7 +12,7 @@ Pin# (Physical) | Pin# (BOARD) | GPIO# (ROCK) | GPIO# (BCM) | Confirmed Working?
 :-------------: | :----------: | :----------: | :---------: | :----------------:
 Pi-2: 3         | 3            | 89           | 2           | YES
 Pi-2: 5         | 5            | 88           | 3           | YES
-Pi-2: 7         | 7            | 60           |             | YES (May cause crashes)
+Pi-2: 7         | 7            | 60           | 4           | YES (May cause crashes)
 Pi-2: 8         | 8            | 64           | 14          |  
 Pi-2: 10        | 10           | 65           | 15          |  
 Pi-2: 12        | 12           | 67           | 18          | YES (Input Only)
